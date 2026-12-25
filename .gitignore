@@ -1,0 +1,19 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.vercel/
+.vscode/
+.DS_Store
+
+# the dataset (download it from the source named in README.md)
+data/
+
+# fake-camera test inputs and screenshots made while testing
+tes/kamera/
+*.y4m
+*.avi
+
+# demo recording and sample photos; remove this line if you want them in the repo
+media/
